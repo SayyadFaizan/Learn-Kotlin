@@ -35,7 +35,7 @@ fun main() {
     // 7. Nullable Reference & Type Conversion
     var nullableText: String? = null   // '?' allows null values, by default kotlin variable are non-nullable
     val num : Int = 2
-    val convertedLong: Long = num.toLong() // Explicit conversion required, we used this because all type in kotlin are object.
+    val convertedLong: Long = num.toLong() // Explicit conversion required, we used this because all types in kotlin are object.
 
     // Output using String Templates ($variable)
     println("$APP_NAME | ID: $fixedId | Counter: $counter")
