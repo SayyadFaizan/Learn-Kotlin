@@ -1,4 +1,12 @@
 fun main() {
+    //Unary operators(+, -, ++, --, !): It means we can perform operation on single variable.
+    val p = 12
+    println(+p) // +12
+    println(-p) // -12
+    //note: Unary operators operate on a single operand, whereas binary operators operate on two operands.
+
+
+
     // 1. ARITHMETIC OPERATORS -> Perform basic math (+, -, *, /, %)
     val a = 10
     val b = 3
@@ -6,8 +14,8 @@ fun main() {
 
     // 2. ASSIGNMENT & UNARY OPERATORS -> Update or modify single variables
     var x = 5
-    x += 3                  // Shorthand for x = x + 3 -> 8 (Also: -=, *=, /=, %=)
-    println(x++)                     // Post-increment (+1) Increment after use that way is print 8 -> 9 (Also: -- for -1)
+    x += 3         // Shorthand for x = x + 3 -> 8 (Also: -=, *=, /=, %=)
+    println(x++)   // Post-increment (+1) Increment after use that way is print 8 -> 9 (Also: -- for -1)
     println("x = $x, Negate = ${-x}") // x = 9, Negate = -9
 
     // 3. COMPARISON & EQUALITY -> Returns Boolean (true/false)
